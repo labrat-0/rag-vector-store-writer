@@ -36,3 +36,6 @@ htmlcov/
 # Apify storage (local dev)
 apify_storage/
 storage/
+
+# GSD planning artifacts
+.planning/
