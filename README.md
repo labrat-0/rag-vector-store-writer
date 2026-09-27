@@ -1,3 +1,5 @@
+<img src="https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/wCP1WauwRX2Gr3Gir-actor-WOGo427flQbMsBvrf-dPUFzRZsuO-rag-vector-store-writer.png" alt="Rag Vector Store Writer logo" width="120">
+
 # RAG Vector Store Writer
 
 Apify Actor that writes embedding vectors to Pinecone or Qdrant vector databases. Chains directly with RAG Embedding Generator output or accepts raw vectors with metadata. Handles batching, retries, collection creation, metadata mapping, and ID generation. Bring your own vector DB API key. MCP-ready for AI agent integration.
