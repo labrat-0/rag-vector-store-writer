@@ -1,3 +1,18 @@
+<!-- ratlabs:retired 2026-10-11 -->
+> [!CAUTION]
+> ## 🧪 Experiment concluded: this actor is retired
+>
+> | | |
+> |---|---|
+> | 🔬 **Status** | Deprecated. No longer maintained. |
+> | 📅 **Retired** | 2026-10-11 |
+> | 🧫 **Lab notes** | This experiment has run its course. The code stays here for reference only. It gets no fixes, updates, or support. |
+> | 🚫 **Apify Store** | No longer listed in the RatLabs Store. |
+>
+> 🐀 Looking for a live tool? Browse the active [RatLabs actors on Apify](https://apify.com/labrat011).
+
+---
+
 <img src="https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/wCP1WauwRX2Gr3Gir-actor-WOGo427flQbMsBvrf-dPUFzRZsuO-rag-vector-store-writer.png" alt="Rag Vector Store Writer logo" width="120">
 
 # RAG Vector Store Writer
