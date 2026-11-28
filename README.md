@@ -1,19 +1,19 @@
 <!-- ratlabs:retired 2026-10-11 -->
-> [!CAUTION]
-> ## 🧪 Experiment concluded: this actor is retired
->
-> | | |
-> |---|---|
-> | 🔬 **Status** | Deprecated. No longer maintained. |
-> | 📅 **Retired** | 2026-10-11 |
-> | 🧫 **Lab notes** | This experiment has run its course. The code stays here for reference only. It gets no fixes, updates, or support. |
-> | 🚫 **Apify Store** | No longer listed in the RatLabs Store. |
->
-> 🐀 Looking for a live tool? Browse the active [RatLabs actors on Apify](https://apify.com/labrat011).
+<div align="center">
 
----
+<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/rag-vector-store-writer/main/.github/ratlabs-banner.svg" alt="RatLabs · RAG Vector Store Writer" width="100%"></a>
 
-<img src="https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/wCP1WauwRX2Gr3Gir-actor-WOGo427flQbMsBvrf-dPUFzRZsuO-rag-vector-store-writer.png" alt="Rag Vector Store Writer logo" width="120">
+![python](https://img.shields.io/badge/python-batched_upserts-39d353?style=for-the-badge&labelColor=000000&color=0b130c&logo=python&logoColor=39d353)
+![vector db](https://img.shields.io/badge/vector_db-qdrant_%C2%B7_pinecone-39d353?style=for-the-badge&labelColor=000000&color=0b130c)
+![license](https://img.shields.io/badge/license-MIT-39d353?style=for-the-badge&labelColor=000000&color=0b130c)
+[![ratlabs](https://img.shields.io/badge/ratlabs-lab-39d353?style=for-the-badge&labelColor=000000&color=0b130c)](https://ratlabs.tech)
+
+</div>
+
+> [!NOTE]
+> 🧪 **Lab archive.** This ran as a live Apify actor until 2026-10-11. It is no longer listed or maintained; the code stays here as a reference build. Live tools: [RatLabs on Apify](https://apify.com/labrat011).
+
+**RAG kit:** [Content Chunker](https://github.com/labrat-0/rag-content-chunker) → [Embedding Generator](https://github.com/labrat-0/rag-embedding-generator) → [Vector Store Writer](https://github.com/labrat-0/rag-vector-store-writer) · [Pipeline (runs all three)](https://github.com/labrat-0/rag-pipeline)
 
 # RAG Vector Store Writer
 
@@ -222,3 +222,13 @@ This actor works as an MCP tool through Apify's hosted MCP server. No custom ser
 ```
 
 AI agents can use this actor to write embedding vectors to Pinecone or Qdrant, build vector indexes, and populate RAG knowledge bases -- all as a callable MCP tool.
+
+---
+
+<div align="center">
+
+<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/rag-vector-store-writer/main/.github/ratlabs-footer.svg" alt="Waste no more time arguing what a good man should be. Be one. Marcus Aurelius" width="100%"></a>
+
+<sub>Built by <a href="https://github.com/labrat-0">Mick Donahue</a> at <a href="https://ratlabs.tech">RatLabs</a> · <a href="https://mickdonahue.io">write-ups</a></sub>
+
+</div>
