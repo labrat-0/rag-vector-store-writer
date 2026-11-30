@@ -227,7 +227,7 @@ AI agents can use this actor to write embedding vectors to Pinecone or Qdrant, b
 
 <div align="center">
 
-<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/rag-vector-store-writer/main/.github/ratlabs-footer.svg?v=202611290858" alt="Waste no more time arguing what a good man should be. Be one. Marcus Aurelius" width="100%"></a>
+<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/rag-vector-store-writer/main/.github/ratlabs-footer.svg?v=202611291812" alt="Waste no more time arguing what a good man should be. Be one. Marcus Aurelius" width="100%"></a>
 
 <sub>Built by <a href="https://github.com/labrat-0">Mick Donahue</a> at <a href="https://ratlabs.tech">RatLabs</a> · <a href="https://mickdonahue.io">write-ups</a></sub>
 
